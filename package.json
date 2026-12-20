@@ -1,0 +1,10 @@
+{
+  "name": "celik-kopru",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Çelik Köprü: Komutan — kapı seçmeli 3B tarayıcı oyunu (Three.js, bağımlılıksız)",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
